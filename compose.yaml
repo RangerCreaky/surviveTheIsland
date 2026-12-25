@@ -1,0 +1,10 @@
+services:
+  island:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - island-games:/app/data
+    restart: unless-stopped
+volumes:
+  island-games:
